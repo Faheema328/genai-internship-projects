@@ -1,0 +1,9 @@
+Tokens are the small units of text that generative AI models process. They can represent words, parts of words, or punctuation, and determine usage and context limits.
+
+A context window is the maximum amount of text a model can consider at once. It includes the prompt and the generated response.
+
+Transformers are neural network architectures that use attention to identify relationships between tokens. They enable language models to understand and generate coherent text.
+
+Hallucination occurs when a model generates information that sounds plausible but is incorrect or unsupported. Retrieval and explicit source grounding can help reduce it.
+
+Prompt engineering is the practice of designing clear instructions, examples, and constraints to guide a model toward useful outputs.
